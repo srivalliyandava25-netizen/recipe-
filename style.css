@@ -1,0 +1,76 @@
+
+body{ 
+   background-image: url(old_photo.avif);
+}
+
+
+h1 {
+    text-align: center;
+    color:whitesmoke;
+   
+    font-size: 70px;
+ }  
+ header:hover{
+   background-color: rgb(165, 75, 42);
+   cursor:pointer;
+ }
+ h5 {
+   text-align: center;
+   color: whitesmoke;
+   font-size: 50px;
+ }
+ h2 {
+    color: rgb(165, 75, 42);
+ } 
+ 
+ div{
+    border: 2px solid black;
+    display: inline-block;
+    background-image:url(back_photo.avif);
+    padding:20px;
+    margin: 100px;
+    gap: 50px;
+    border-radius: 5px;
+    cursor: pointer;
+ }
+ p {
+    color: rgb(48, 45, 48);
+    font-size: 20px;
+    transform: scale(1.02);
+    box-shadow: 0 8px 25px;
+ }
+ img.hover {
+    transform: scale(1.02);
+    box-shadow: 0 8px 25;
+ }
+ li.hover {
+    transform: scale(1.02);
+    box-shadow: 0 8px 25;
+ }
+ h2 {
+   color: rgba(66, 27, 8, 0.81);
+   font-size: 20px;
+   transform: scale(1.02);
+   box-shadow: 0 8px 25px;
+ }
+ img.hover {
+   transform: scale(1.02) ;
+   box-shadow: 0 8px 25px
+ }
+ footer {
+   color: rgb(5, 5, 5);
+   font-size: 50px;
+   text-align: center;
+ }
+footer:hover{
+   background-color:rgb(146, 145, 145);
+   cursor:pointer;
+}
+
+ol {
+   list-style: none;
+   padding: 0;
+}
+
+
+
